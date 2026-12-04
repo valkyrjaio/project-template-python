@@ -13,4 +13,4 @@ class TemplateInfo:
     """Package version metadata, updated by the release workflow."""
 
     VERSION: Final[str] = "26.0.33"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 3 2026 09:13:47 MST"
+    VERSION_BUILD_DATE_TIME: Final[str] = "December 4 2026 14:46:56 MST"
