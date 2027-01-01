@@ -12,5 +12,5 @@ from typing import Final
 class TemplateInfo:
     """Package version metadata, updated by the release workflow."""
 
-    VERSION: Final[str] = "26.0.44"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 31 2026 13:50:11 MST"
+    VERSION: Final[str] = "26.0.45"
+    VERSION_BUILD_DATE_TIME: Final[str] = "January 1 2027 14:07:43 MST"
